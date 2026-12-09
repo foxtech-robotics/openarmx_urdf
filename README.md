@@ -62,13 +62,10 @@ This package is part of the OpenArmX robot platform ecosystem and is intended fo
 ---
 
 ## Contact Us
-
-### Chengdu Changshu Robotics Co., Ltd.
-
+### FOXTECH
 | Contact | Information |
-|---------|------------|
-| Email | openarmrobot@gmail.com |
-| Phone/WeChat | +86-17746530375 |
-| Website | <https://openarmx.com/> |
-| Address | Huacheng Machinery Factory, No. 11 Xinye 8th Street, West Area, Tianjin Economic-Technological Development Area |
-| Contact Person | Mr. Wang |
+|---------|------|
+| 📧 Email | 844219958@qq.com |
+| 📱 Phone / WeChat | +86‑15222800625 |
+| 📍 Address | Huayuan Science Park, National Independent Innovation Demonstration Zone, Xiqing District, Tianjin, China |
+| 👤 Contact Person | Mr. Zhang |
